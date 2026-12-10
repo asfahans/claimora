@@ -1,23 +1,23 @@
 [
   {
     "handler_id": "HND-01",
-    "name": "Dana Whitfield",
+    "name": "Rahul Mehta",
     "role": "Senior Claims Handler",
-    "email": "dana.whitfield@undercover.example",
+    "email": "rahul.mehta@claimora.example",
     "can_approve_over_limit": true
   },
   {
     "handler_id": "HND-02",
-    "name": "Marcus Oyelaran",
+    "name": "Amit Kulkarni",
     "role": "Claims Handler",
-    "email": "marcus.oyelaran@undercover.example",
+    "email": "amit.kulkarni@claimora.example",
     "can_approve_over_limit": true
   },
   {
     "handler_id": "HND-03",
-    "name": "Priya Raman",
+    "name": "Priya Nair",
     "role": "Claims Handler",
-    "email": "priya.raman@undercover.example",
+    "email": "priya.nair@claimora.example",
     "can_approve_over_limit": true
   }
 ]

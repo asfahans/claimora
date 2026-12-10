@@ -1,65 +1,111 @@
 {
   "plans": [
     {
-      "plan": "economy",
-      "name": "UnderCover Economy",
-      "trip_cancellation_max": 1500.00,
-      "trip_delay_waiting_hours": 12,
-      "trip_delay_max": 300.00,
-      "baggage_delay_waiting_hours": 24,
-      "baggage_delay_max": 100.00,
-      "baggage_max": 750.00,
-      "per_item_limit": 150.00,
-      "passport_max": 150.00,
-      "emergency_medical_max": 25000.00,
-      "deductible": 100.00
+      "plan": "essential",
+      "name": "Claimora Motor Essential",
+      "own_damage_cover": true,
+      "third_party_liability_cover": true,
+      "own_damage_claim_limit": "up_to_vehicle_idv",
+      "total_loss_threshold_percent_idv": 75,
+      "theft_claim_limit_percent_idv": 100,
+      "accessories_cover_limit": 0,
+      "engine_protection_limit": 0,
+      "consumables_cover_limit": 0,
+      "key_replacement_limit": 0,
+      "roadside_assistance_events": 0,
+      "daily_transport_allowance": 0,
+      "daily_transport_max_days": 0,
+      "voluntary_deductible": 0
+    },
+    {
+      "plan": "standard",
+      "name": "Claimora Motor Standard",
+      "own_damage_cover": true,
+      "third_party_liability_cover": true,
+      "own_damage_claim_limit": "up_to_vehicle_idv",
+      "total_loss_threshold_percent_idv": 75,
+      "theft_claim_limit_percent_idv": 100,
+      "accessories_cover_limit": 15000,
+      "engine_protection_limit": 50000,
+      "consumables_cover_limit": 10000,
+      "key_replacement_limit": 5000,
+      "roadside_assistance_events": 2,
+      "daily_transport_allowance": 500,
+      "daily_transport_max_days": 5,
+      "voluntary_deductible": 0
     },
     {
       "plan": "premium",
-      "name": "UnderCover Premium",
-      "trip_cancellation_max": 5000.00,
-      "trip_delay_waiting_hours": 6,
-      "trip_delay_max": 800.00,
-      "baggage_delay_waiting_hours": 12,
-      "baggage_delay_max": 300.00,
-      "baggage_max": 1500.00,
-      "per_item_limit": 300.00,
-      "passport_max": 250.00,
-      "emergency_medical_max": 100000.00,
-      "deductible": 50.00
-    },
-    {
-      "plan": "first",
-      "name": "UnderCover First",
-      "trip_cancellation_max": 10000.00,
-      "trip_delay_waiting_hours": 3,
-      "trip_delay_max": 1500.00,
-      "baggage_delay_waiting_hours": 6,
-      "baggage_delay_max": 500.00,
-      "baggage_max": 3000.00,
-      "per_item_limit": 500.00,
-      "passport_max": 400.00,
-      "emergency_medical_max": 250000.00,
-      "deductible": 0.00
+      "name": "Claimora Motor Premium",
+      "own_damage_cover": true,
+      "third_party_liability_cover": true,
+      "own_damage_claim_limit": "up_to_vehicle_idv",
+      "total_loss_threshold_percent_idv": 75,
+      "theft_claim_limit_percent_idv": 100,
+      "accessories_cover_limit": 30000,
+      "engine_protection_limit": 100000,
+      "consumables_cover_limit": 20000,
+      "key_replacement_limit": 10000,
+      "roadside_assistance_events": 4,
+      "daily_transport_allowance": 1000,
+      "daily_transport_max_days": 10,
+      "voluntary_deductible": 0
     }
   ],
-  "deductible_applies_to": ["baggage", "emergency_medical"],
+  "compulsory_deductible_by_engine_cc": {
+    "up_to_1500": 1000,
+    "above_1500": 2000
+  },
+  "deductible_applies_to": [
+    "own_damage",
+    "partial_loss",
+    "accidental_damage",
+    "fire_damage",
+    "theft_damage",
+    "flood_damage"
+  ],
   "add_ons": [
     {
-      "add_on": "adventure_sports",
-      "name": "Adventure Sports",
-      "effect": "Covers injuries from the adventure sports listed in the policy wording."
+      "add_on": "zero_depreciation",
+      "name": "Zero Depreciation Cover",
+      "effect": "Waives applicable depreciation deductions on covered replaced parts, subject to policy conditions and exclusions.",
+      "maximum_vehicle_age_years": 5
     },
     {
-      "add_on": "pre_existing_waiver",
-      "name": "Pre-Existing Condition Waiver",
-      "effect": "Removes the pre-existing condition exclusion from Emergency Medical."
+      "add_on": "engine_protection",
+      "name": "Engine Protection Cover",
+      "effect": "Covers specified engine and gearbox damage arising from events such as water ingress or lubricant leakage, subject to policy conditions."
     },
     {
-      "add_on": "electronics_plus",
-      "name": "Electronics Plus",
-      "effect": "Raises the per-item limit for electronics to the amount below.",
-      "electronics_per_item_limit": 1200.00
+      "add_on": "consumables_cover",
+      "name": "Consumables Cover",
+      "effect": "Covers eligible consumables such as engine oil, nuts, bolts, lubricants and coolant during an admissible repair."
+    },
+    {
+      "add_on": "roadside_assistance",
+      "name": "Roadside Assistance",
+      "effect": "Provides assistance for breakdowns, towing, flat tyres, battery issues and emergency roadside support."
+    },
+    {
+      "add_on": "return_to_invoice",
+      "name": "Return to Invoice",
+      "effect": "Provides the eligible difference between the insured declared value and the original invoice-related amount in specified total-loss or theft situations, subject to policy terms."
+    },
+    {
+      "add_on": "accessories_protection",
+      "name": "Electrical and Non-Electrical Accessories Protection",
+      "effect": "Covers insured electrical and non-electrical vehicle accessories against specified accidental damage or theft."
+    },
+    {
+      "add_on": "key_replacement",
+      "name": "Key and Lock Replacement",
+      "effect": "Covers eligible replacement costs for lost, stolen or damaged vehicle keys and locks, subject to limits."
+    },
+    {
+      "add_on": "personal_belongings",
+      "name": "Personal Belongings Cover",
+      "effect": "Covers specified personal belongings inside the insured vehicle against covered loss or damage, subject to exclusions and limits.",
+      "maximum_limit": 10000
     }
   ]
 }

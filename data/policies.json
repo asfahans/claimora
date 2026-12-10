@@ -1,925 +1,1270 @@
 [
   {
-    "policy_id": "POL-2001",
-    "customer_id": "CUS-3001",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-04-22",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Rome, Italy",
-      "departs_on": "2026-06-10",
-      "returns_on": "2026-06-18",
-      "trip_cost": 3100.0
-    },
-    "travelers": [
-      "Maya Patel"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2002",
-    "customer_id": "CUS-3002",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-11",
-    "sold_through": "Northwind Airlines checkout",
-    "trip": {
-      "destination": "Prague, Czech Republic",
-      "departs_on": "2026-06-20",
-      "returns_on": "2026-06-29",
-      "trip_cost": 2650.0
-    },
-    "travelers": [
-      "Tom Becker"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2003",
-    "customer_id": "CUS-3003",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-04",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Lisbon, Portugal",
-      "departs_on": "2026-06-22",
-      "returns_on": "2026-07-01",
-      "trip_cost": 2900.0
-    },
-    "travelers": [
-      "Aiko Tanaka"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2004",
-    "customer_id": "CUS-3004",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-26",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Edinburgh, United Kingdom",
-      "departs_on": "2026-07-01",
-      "returns_on": "2026-07-09",
-      "trip_cost": 3400.0
-    },
-    "travelers": [
-      "Danielle Okafor"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2005",
-    "customer_id": "CUS-3005",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-20",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Nairobi and the Maasai Mara, Kenya",
-      "departs_on": "2026-06-28",
-      "returns_on": "2026-07-09",
-      "trip_cost": 6800.0
-    },
-    "travelers": [
-      "Oliver Grant"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2006",
-    "customer_id": "CUS-3005",
-    "plan": "first",
-    "add_ons": [],
-    "purchased_on": "2026-07-21",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Bentota, Sri Lanka",
-      "departs_on": "2026-08-08",
-      "returns_on": "2026-08-20",
-      "trip_cost": 5200.0
-    },
-    "travelers": [
-      "Oliver Grant"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2007",
-    "customer_id": "CUS-3007",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-06-02",
-    "sold_through": "Northwind Airlines checkout",
-    "trip": {
-      "destination": "Stockholm, Sweden",
-      "departs_on": "2026-07-10",
-      "returns_on": "2026-07-17",
-      "trip_cost": 2200.0
-    },
-    "travelers": [
-      "Greg Kowalski"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2008",
-    "customer_id": "CUS-3008",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-04-17",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Seattle, Washington",
-      "departs_on": "2026-06-20",
-      "returns_on": "2026-06-27",
-      "trip_cost": 2800.0
-    },
-    "travelers": [
-      "Dorothy Gale"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2009",
-    "customer_id": "CUS-3009",
-    "plan": "premium",
+    "policy_id": "POL-MOT-2026-0001",
+    "policy_number": "2026000010100001",
+    "customer_id": "CUS1000456790",
+    "insured_name": "Aarav Mehta",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
     "add_ons": [
-      "electronics_plus"
+      "zero_depreciation",
+      "roadside_assistance",
+      "consumables_cover"
     ],
-    "purchased_on": "2026-06-08",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Barcelona, Spain",
-      "departs_on": "2026-07-18",
-      "returns_on": "2026-07-26",
-      "trip_cost": 2750.0
+    "purchased_on": "2026-09-07",
+    "policy_period": {
+      "starts_on": "2026-09-07",
+      "expires_on": "2027-09-06"
     },
-    "travelers": [
-      "Sofia Reyes"
+    "sold_through": "Bharat Shield website",
+    "vehicle": {
+      "registration_number": "MH02DK4821",
+      "make": "Hyundai",
+      "model": "Creta",
+      "variant": "SX",
+      "year_of_manufacture": 2022,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 550000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 0,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100001",
+      "incident_date": "2026-11-18",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
+  }, 
+  {
+    "policy_id": "POL-MOT-2026-0002",
+    "policy_number": "2026000010100002",
+    "customer_id": "CUS1000456791",
+    "insured_name": "Ananya Iyer",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "third_party",
+    "policy_type": "third_party_only",
+    "add_ons": [
+      "roadside_assistance"
     ],
-    "status": "active"
+    "purchased_on": "2026-08-18",
+    "policy_period": {
+      "starts_on": "2026-08-18",
+      "expires_on": "2027-08-17"
+    },
+    "sold_through": "Authorised Hyundai dealership",
+    "vehicle": {
+      "registration_number": "MH12QF7316",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "variant": "Zeta",
+      "year_of_manufacture": 2021,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 325000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": false,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": false,
+      "theft": false,
+      "natural_perils": false,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 0,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 0,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100002",
+      "incident_date": "2026-11-21",
+      "decision": "decline"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing. This is a Third-Party Only policy. Own Damage cover and Zero Depreciation add-on were not purchased. Coverage, limits and other policy details are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2010",
-    "customer_id": "CUS-3010",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-29",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Las Vegas, Nevada",
-      "departs_on": "2026-06-19",
-      "returns_on": "2026-06-22",
-      "trip_cost": 1900.0
-    },
-    "travelers": [
-      "Stuart Price"
+    "policy_id": "POL-MOT-2026-0003",
+    "policy_number": "2026000010100003",
+    "customer_id": "CUS1000456792",
+    "insured_name": "Rohan Kulkarni",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "roadside_assistance"
     ],
-    "status": "active"
+    "purchased_on": "2026-09-30",
+    "policy_period": {
+      "starts_on": "2026-09-30",
+      "expires_on": "2027-09-29"
+    },
+    "sold_through": "PolicyBazaar partner channel",
+    "vehicle": {
+      "registration_number": "KA03MN6194",
+      "make": "Tata",
+      "model": "Nexon",
+      "variant": "XZ Plus",
+      "year_of_manufacture": 2023,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 530000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 2500
+    },
+    "no_claim_bonus_percent": 25,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100003",
+      "incident_date": "2026-11-23",
+      "decision": "refer"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2011",
-    "customer_id": "CUS-3011",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-04-30",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Lake Como, Italy",
-      "departs_on": "2026-06-02",
-      "returns_on": "2026-06-10",
-      "trip_cost": 3400.0
-    },
-    "travelers": [
-      "Owen Gallagher"
+    "policy_id": "POL-MOT-2026-0004",
+    "policy_number": "2026000010100004",
+    "customer_id": "CUS1000456793",
+    "insured_name": "Priya Sharma",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "engine_protect",
+      "roadside_assistance"
     ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2012",
-    "customer_id": "CUS-3012",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-30",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Paris, France and Lausanne, Switzerland",
-      "departs_on": "2026-06-25",
-      "returns_on": "2026-07-10",
-      "trip_cost": 4300.0
-    },
-    "travelers": [
-      "Hadley Richards"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2013",
-    "customer_id": "CUS-3013",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-07-01",
-    "sold_through": "Northwind Airlines checkout",
-    "trip": {
-      "destination": "Cancun, Mexico",
-      "departs_on": "2026-07-24",
-      "returns_on": "2026-07-31",
-      "trip_cost": 1850.0
-    },
-    "travelers": [
-      "Brian O'Connell"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2014",
-    "customer_id": "CUS-3014",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-05-12",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Cancun, Mexico",
-      "departs_on": "2026-06-27",
-      "returns_on": "2026-07-04",
-      "trip_cost": 1900.0
-    },
-    "travelers": [
-      "Jordan Ellis-Wright"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2015",
-    "customer_id": "CUS-3015",
-    "plan": "first",
-    "add_ons": [],
-    "purchased_on": "2026-04-02",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Paris, France",
-      "departs_on": "2026-06-20",
-      "returns_on": "2026-06-30",
-      "trip_cost": 9600.0
-    },
-    "travelers": [
-      "Kate Callister",
-      "Peter Callister",
-      "Megan Callister",
-      "Jeff Callister",
-      "Linnie Callister",
-      "Kevin Callister"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2016",
-    "customer_id": "CUS-3016",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-06-20",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Mexico City, Mexico",
-      "departs_on": "2026-07-20",
-      "returns_on": "2026-07-27",
-      "trip_cost": 1700.0
-    },
-    "travelers": [
-      "Robert Haines"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2017",
-    "customer_id": "CUS-3017",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-06-11",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Naples and the Amalfi Coast, Italy",
-      "departs_on": "2026-07-11",
-      "returns_on": "2026-07-21",
-      "trip_cost": 2600.0
-    },
-    "travelers": [
-      "Emily Nguyen"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2018",
-    "customer_id": "CUS-3018",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-09",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Florence, Italy",
-      "departs_on": "2026-06-16",
-      "returns_on": "2026-06-25",
-      "trip_cost": 3300.0
-    },
-    "travelers": [
-      "Hector Villanueva"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2019",
-    "customer_id": "CUS-3019",
-    "plan": "premium",
-    "add_ons": [],
     "purchased_on": "2026-07-30",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Bogota, Colombia",
-      "departs_on": "2026-08-14",
-      "returns_on": "2026-08-18",
-      "trip_cost": 1400.0
+    "policy_period": {
+      "starts_on": "2026-07-30",
+      "expires_on": "2027-07-29"
     },
-    "travelers": [
-      "Victor Salazar"
-    ],
-    "status": "active"
+    "sold_through": "HDFC Bank insurance desk",
+    "vehicle": {
+      "registration_number": "DL8CAF2947",
+      "make": "Honda",
+      "model": "City",
+      "variant": "VX",
+      "year_of_manufacture": 2020,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 355000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 35,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100004",
+      "incident_date": "2026-11-25",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2020",
-    "customer_id": "CUS-3020",
-    "plan": "first",
-    "add_ons": [],
-    "purchased_on": "2026-06-24",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Bali, Indonesia",
-      "departs_on": "2026-08-16",
-      "returns_on": "2026-08-28",
-      "trip_cost": 5600.0
-    },
-    "travelers": [
-      "Nadia Rahman"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2021",
-    "customer_id": "CUS-3021",
-    "plan": "premium",
+    "policy_id": "POL-MOT-2026-0005",
+    "policy_number": "2026000010100005",
+    "customer_id": "CUS1000456794",
+    "insured_name": "Arjun Reddy",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
     "add_ons": [
-      "electronics_plus"
+      "zero_depreciation",
+      "consumables_cover"
     ],
-    "purchased_on": "2026-05-20",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Buenos Aires, Argentina",
-      "departs_on": "2026-07-02",
-      "returns_on": "2026-07-12",
-      "trip_cost": 3300.0
+    "purchased_on": "2026-09-04",
+    "policy_period": {
+      "starts_on": "2026-09-04",
+      "expires_on": "2027-09-03"
     },
-    "travelers": [
-      "Camille Fontaine"
-    ],
-    "status": "active"
+    "sold_through": "Authorised Maruti Suzuki dealership",
+    "vehicle": {
+      "registration_number": "TS09EX5082",
+      "make": "Kia",
+      "model": "Seltos",
+      "variant": "HTK Plus",
+      "year_of_manufacture": 2022,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 585000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 20,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100005",
+      "incident_date": "2026-11-26",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2022",
-    "customer_id": "CUS-3022",
-    "plan": "first",
-    "add_ons": [],
-    "purchased_on": "2026-05-30",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Istanbul to Paris by rail",
-      "departs_on": "2026-07-18",
-      "returns_on": "2026-07-27",
-      "trip_cost": 8400.0
-    },
-    "travelers": [
-      "Caroline Hubbard"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2023",
-    "customer_id": "CUS-3023",
-    "plan": "first",
-    "add_ons": [],
-    "purchased_on": "2026-05-11",
-    "sold_through": "Northwind Airlines checkout",
-    "trip": {
-      "destination": "Vancouver, Canada",
-      "departs_on": "2026-07-03",
-      "returns_on": "2026-07-10",
-      "trip_cost": 5600.0
-    },
-    "travelers": [
-      "Stephanie Marsh",
-      "Colin Marsh"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2024",
-    "customer_id": "CUS-3024",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-06-01",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Bogota and Cartagena, Colombia",
-      "departs_on": "2026-07-02",
-      "returns_on": "2026-07-14",
-      "trip_cost": 2900.0
-    },
-    "travelers": [
-      "Isabel Moreno"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2025",
-    "customer_id": "CUS-3025",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-07-08",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Anchorage, Alaska",
-      "departs_on": "2026-08-01",
-      "returns_on": "2026-08-09",
-      "trip_cost": 2200.0
-    },
-    "travelers": [
-      "Curtis Ballard"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2101",
-    "customer_id": "CUS-3101",
-    "plan": "first",
-    "add_ons": [],
-    "purchased_on": "2026-04-15",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Round the world: London, Suez, Mumbai, Kolkata, Hong Kong, Yokohama, San Francisco, New York",
-      "departs_on": "2026-06-01",
-      "returns_on": "2026-08-19",
-      "trip_cost": 18400.0
-    },
-    "travelers": [
-      "Phil Fogg",
-      "Jean Passepartout"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2102",
-    "customer_id": "CUS-3102",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-07-25",
-    "sold_through": "Northwind Airlines checkout",
-    "trip": {
-      "destination": "San Francisco, California",
-      "departs_on": "2026-08-20",
-      "returns_on": "2026-08-25",
-      "trip_cost": 1600.0
-    },
-    "travelers": [
-      "Tyler Brooks"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2103",
-    "customer_id": "CUS-3103",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-01",
-    "sold_through": "Northwind Airlines checkout",
-    "trip": {
-      "destination": "Hanoi and Sapa, Vietnam",
-      "departs_on": "2026-06-08",
-      "returns_on": "2026-06-20",
-      "trip_cost": 3900.0
-    },
-    "travelers": [
-      "Dennis Kaminski",
-      "Carol Kaminski"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2104",
-    "customer_id": "CUS-3104",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-12",
-    "sold_through": "Polar Star Cruises checkout",
-    "trip": {
-      "destination": "Alaska Inside Passage cruise from Seattle",
-      "departs_on": "2026-08-01",
-      "returns_on": "2026-08-08",
-      "trip_cost": 4700.0
-    },
-    "travelers": [
-      "Walter Ferris",
-      "June Ferris"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2105",
-    "customer_id": "CUS-3105",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-03-28",
-    "sold_through": "Andes Trails checkout",
-    "trip": {
-      "destination": "Cusco and Machu Picchu, Peru",
-      "departs_on": "2026-08-03",
-      "returns_on": "2026-08-14",
-      "trip_cost": 2400.0
-    },
-    "travelers": [
-      "Daniel Cho"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2106",
-    "customer_id": "CUS-3106",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-18",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "South Island, New Zealand",
-      "departs_on": "2026-07-02",
-      "returns_on": "2026-07-16",
-      "trip_cost": 5200.0
-    },
-    "travelers": [
-      "Colin Meadows"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2107",
-    "customer_id": "CUS-3107",
-    "plan": "first",
-    "add_ons": [],
-    "purchased_on": "2026-06-24",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Cancun, Mexico",
-      "departs_on": "2026-07-24",
-      "returns_on": "2026-07-31",
-      "trip_cost": 5600.0
-    },
-    "travelers": [
-      "Gloria Esposito",
-      "Frank Esposito"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2108",
-    "customer_id": "CUS-3108",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-06-18",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Los Angeles, California, by rail",
-      "departs_on": "2026-07-16",
-      "returns_on": "2026-07-26",
-      "trip_cost": 2900.0
-    },
-    "travelers": [
-      "Marjorie Keane",
-      "Howard Keane"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2109",
-    "customer_id": "CUS-3109",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-04-30",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Bistrita and the Borgo Pass, Romania",
-      "departs_on": "2026-06-03",
-      "returns_on": "2026-06-20",
-      "trip_cost": 3200.0
-    },
-    "travelers": [
-      "Jonathan Harker"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2110",
-    "customer_id": "CUS-3110",
-    "plan": "first",
-    "add_ons": [],
-    "purchased_on": "2026-07-02",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Paris, France",
-      "departs_on": "2026-08-23",
-      "returns_on": "2026-08-31",
-      "trip_cost": 5400.0
-    },
-    "travelers": [
-      "Amara Osei"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2111",
-    "customer_id": "CUS-3111",
-    "plan": "first",
+    "policy_id": "POL-MOT-2026-0006",
+    "policy_number": "2026000010100006",
+    "customer_id": "CUS1000456795",
+    "insured_name": "Neha Nair",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
     "add_ons": [
-      "adventure_sports"
+      "zero_depreciation",
+      "roadside_assistance"
     ],
-    "purchased_on": "2026-05-30",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Cozumel, Mexico",
-      "departs_on": "2026-07-05",
-      "returns_on": "2026-07-12",
-      "trip_cost": 3900.0
+    "purchased_on": "2026-09-22",
+    "policy_period": {
+      "starts_on": "2026-09-22",
+      "expires_on": "2027-09-21"
     },
-    "travelers": [
-      "Leilani Kahale"
-    ],
-    "status": "active"
+    "sold_through": "Bharat Shield mobile app",
+    "vehicle": {
+      "registration_number": "TN10BP8462",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "variant": "GX",
+      "year_of_manufacture": 2021,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 600000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 2000,
+      "voluntary": 2500
+    },
+    "no_claim_bonus_percent": 0,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100006",
+      "incident_date": "2026-11-27",
+      "decision": "refer"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2112",
-    "customer_id": "CUS-3112",
-    "plan": "economy",
+    "policy_id": "POL-MOT-2026-0007",
+    "policy_number": "2026000010100007",
+    "customer_id": "CUS1000456796",
+    "insured_name": "Vikram Desai",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
     "add_ons": [
-      "electronics_plus"
+      "roadside_assistance",
+      "key_and_lock_replacement"
     ],
-    "purchased_on": "2026-06-15",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Krabi, Thailand",
-      "departs_on": "2026-07-11",
-      "returns_on": "2026-07-25",
-      "trip_cost": 2100.0
+    "purchased_on": "2026-07-09",
+    "policy_period": {
+      "starts_on": "2026-07-09",
+      "expires_on": "2027-07-08"
     },
-    "travelers": [
-      "Mia Castellano"
-    ],
-    "status": "active"
+    "sold_through": "Independent insurance broker",
+    "vehicle": {
+      "registration_number": "WB06AK1735",
+      "make": "Mahindra",
+      "model": "XUV300",
+      "variant": "W8",
+      "year_of_manufacture": 2020,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 475000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 20,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100007",
+      "incident_date": "2026-11-29",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2113",
-    "customer_id": "CUS-3113",
-    "plan": "first",
-    "add_ons": [],
-    "purchased_on": "2026-06-15",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Reykjavik, Iceland",
-      "departs_on": "2026-08-21",
-      "returns_on": "2026-08-29",
-      "trip_cost": 6100.0
-    },
-    "travelers": [
-      "Grace Liu",
-      "Ben Liu"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2114",
-    "customer_id": "CUS-3114",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-14",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Guildford and the Surrey Hills, England",
-      "departs_on": "2026-06-29",
-      "returns_on": "2026-07-10",
-      "trip_cost": 3100.0
-    },
-    "travelers": [
-      "Arthur Dent"
-    ],
-    "status": "active"
-  },
-  {
-    "policy_id": "POL-2115",
-    "customer_id": "CUS-3115",
-    "plan": "premium",
+    "policy_id": "POL-MOT-2026-0008",
+    "policy_number": "2026000010100008",
+    "customer_id": "CUS1000456797",
+    "insured_name": "Kavya Menon",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
     "add_ons": [
-      "pre_existing_waiver"
+      "zero_depreciation"
     ],
-    "purchased_on": "2026-06-05",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Vancouver, Canada",
-      "departs_on": "2026-08-10",
-      "returns_on": "2026-08-17",
-      "trip_cost": 2800.0
+    "purchased_on": "2026-08-31",
+    "policy_period": {
+      "starts_on": "2026-08-31",
+      "expires_on": "2027-08-30"
     },
-    "travelers": [
-      "Harold Benson"
-    ],
-    "status": "active"
+    "sold_through": "Authorised Toyota dealership",
+    "vehicle": {
+      "registration_number": "GJ01RV6389",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "variant": "VXi",
+      "year_of_manufacture": 2019,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 255000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 25,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100008",
+      "incident_date": "2026-11-30",
+      "decision": "refer"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2116",
-    "customer_id": "CUS-3116",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-05-12",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Cancun, Mexico",
-      "departs_on": "2026-06-06",
-      "returns_on": "2026-06-13",
-      "trip_cost": 1800.0
-    },
-    "travelers": [
-      "Marisol Vega"
+    "policy_id": "POL-MOT-2026-0009",
+    "policy_number": "2026000010100009",
+    "customer_id": "CUS1000456798",
+    "insured_name": "Aditya Singh",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "roadside_assistance"
     ],
-    "status": "active"
+    "purchased_on": "2026-10-15",
+    "policy_period": {
+      "starts_on": "2026-10-15",
+      "expires_on": "2027-10-14"
+    },
+    "sold_through": "Bharat Shield website",
+    "vehicle": {
+      "registration_number": "RJ14CX9026",
+      "make": "Hyundai",
+      "model": "i20",
+      "variant": "Sportz",
+      "year_of_manufacture": 2022,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 510000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 2500
+    },
+    "no_claim_bonus_percent": 35,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100009",
+      "incident_date": "2026-12-01",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2117",
-    "customer_id": "CUS-3117",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-07-02",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Rio de Janeiro, Brazil",
-      "departs_on": "2026-08-08",
-      "returns_on": "2026-08-16",
-      "trip_cost": 2300.0
-    },
-    "travelers": [
-      "Trevor Mallory"
+    "policy_id": "POL-MOT-2026-0010",
+    "policy_number": "2026000010100010",
+    "customer_id": "CUS1000456799",
+    "insured_name": "Sneha Patil",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "roadside_assistance"
     ],
-    "status": "active"
+    "purchased_on": "2026-08-19",
+    "policy_period": {
+      "starts_on": "2026-08-19",
+      "expires_on": "2027-08-18"
+    },
+    "sold_through": "Authorised Hyundai dealership",
+    "vehicle": {
+      "registration_number": "KL07CG4518",
+      "make": "Renault",
+      "model": "Kiger",
+      "variant": "RXT",
+      "year_of_manufacture": 2023,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 445000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 20,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100010",
+      "incident_date": "2026-12-02",
+      "decision": "refer"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2118",
-    "customer_id": "CUS-3118",
-    "plan": "first",
-    "add_ons": [],
-    "purchased_on": "2026-05-04",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Singapore",
-      "departs_on": "2026-06-13",
-      "returns_on": "2026-06-21",
-      "trip_cost": 6200.0
-    },
-    "travelers": [
-      "Julian Okoro"
+    "policy_id": "POL-MOT-2026-0011",
+    "policy_number": "2026000010100011",
+    "customer_id": "CUS1000456800",
+    "insured_name": "Rahul Verma",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "consumables_cover"
     ],
-    "status": "active"
+    "purchased_on": "2026-10-01",
+    "policy_period": {
+      "starts_on": "2026-10-01",
+      "expires_on": "2027-09-30"
+    },
+    "sold_through": "PolicyBazaar partner channel",
+    "vehicle": {
+      "registration_number": "UP32LN7854",
+      "make": "Tata",
+      "model": "Punch",
+      "variant": "Adventure",
+      "year_of_manufacture": 2024,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 605000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 0,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100011",
+      "incident_date": "2026-12-02",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2119",
-    "customer_id": "CUS-3119",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-07-08",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Queenstown, New Zealand",
-      "departs_on": "2026-08-02",
-      "returns_on": "2026-08-15",
-      "trip_cost": 4100.0
-    },
-    "travelers": [
-      "Jake Morrison"
+    "policy_id": "POL-MOT-2026-0012",
+    "policy_number": "2026000010100012",
+    "customer_id": "CUS1000456801",
+    "insured_name": "Ishita Kapoor",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "roadside_assistance"
     ],
-    "status": "active"
+    "purchased_on": "2026-09-06",
+    "policy_period": {
+      "starts_on": "2026-09-06",
+      "expires_on": "2027-09-05"
+    },
+    "sold_through": "HDFC Bank insurance desk",
+    "vehicle": {
+      "registration_number": "CH01BT3287",
+      "make": "Volkswagen",
+      "model": "Polo",
+      "variant": "Highline",
+      "year_of_manufacture": 2018,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 200000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 2500
+    },
+    "no_claim_bonus_percent": 20,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100012",
+      "incident_date": "2026-12-03",
+      "decision": "refer"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2120",
-    "customer_id": "CUS-3120",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-07-01",
-    "sold_through": "Northwind Airlines checkout",
-    "trip": {
-      "destination": "Reykjavik, Iceland",
-      "departs_on": "2026-08-10",
-      "returns_on": "2026-08-19",
-      "trip_cost": 4100.0
-    },
-    "travelers": [
-      "Lorraine Baptiste"
+    "policy_id": "POL-MOT-2026-0013",
+    "policy_number": "2026000010100013",
+    "customer_id": "CUS1000456802",
+    "insured_name": "Karan Malhotra",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "engine_protect"
     ],
-    "status": "active"
+    "purchased_on": "2026-07-26",
+    "policy_period": {
+      "starts_on": "2026-07-26",
+      "expires_on": "2027-07-25"
+    },
+    "sold_through": "Authorised Maruti Suzuki dealership",
+    "vehicle": {
+      "registration_number": "MP09ZA6143",
+      "make": "Honda",
+      "model": "Amaze",
+      "variant": "S",
+      "year_of_manufacture": 2021,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 400000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 25,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100013",
+      "incident_date": "2026-12-03",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2121",
-    "customer_id": "CUS-3121",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-05-20",
-    "sold_through": "Skylark Airways checkout",
-    "trip": {
-      "destination": "Sydney and the Great Barrier Reef, Australia",
-      "departs_on": "2026-07-06",
-      "returns_on": "2026-07-20",
-      "trip_cost": 6900.0
-    },
-    "travelers": [
-      "Philip Sherman"
+    "policy_id": "POL-MOT-2026-0014",
+    "policy_number": "2026000010100014",
+    "customer_id": "CUS1000456803",
+    "insured_name": "Pooja Joshi",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "roadside_assistance"
     ],
-    "status": "active"
+    "purchased_on": "2026-09-20",
+    "policy_period": {
+      "starts_on": "2026-09-20",
+      "expires_on": "2027-09-19"
+    },
+    "sold_through": "Bharat Shield mobile app",
+    "vehicle": {
+      "registration_number": "GJ05PK2871",
+      "make": "Maruti Suzuki",
+      "model": "Brezza",
+      "variant": "VXi",
+      "year_of_manufacture": 2023,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 425000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 35,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100014",
+      "incident_date": "2026-12-04",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2122",
-    "customer_id": "CUS-3122",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-07-19",
-    "sold_through": "Northwind Airlines checkout",
-    "trip": {
-      "destination": "Munich, Germany",
-      "departs_on": "2026-08-09",
-      "returns_on": "2026-08-17",
-      "trip_cost": 2300.0
-    },
-    "travelers": [
-      "Carla Jennings"
+    "policy_id": "POL-MOT-2026-0015",
+    "policy_number": "2026000010100015",
+    "customer_id": "CUS1000456804",
+    "insured_name": "Siddharth Rao",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "roadside_assistance"
     ],
-    "status": "active"
+    "purchased_on": "2026-10-06",
+    "policy_period": {
+      "starts_on": "2026-10-06",
+      "expires_on": "2027-10-05"
+    },
+    "sold_through": "Independent insurance broker",
+    "vehicle": {
+      "registration_number": "MH31FR5602",
+      "make": "Mahindra",
+      "model": "Scorpio-N",
+      "variant": "Z4",
+      "year_of_manufacture": 2024,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 795000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 2500
+    },
+    "no_claim_bonus_percent": 20,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100015",
+      "incident_date": "2026-12-04",
+      "decision": "refer"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2123",
-    "customer_id": "CUS-3123",
-    "plan": "first",
-    "add_ons": [],
-    "purchased_on": "2026-04-22",
-    "sold_through": "TripNest checkout",
-    "trip": {
-      "destination": "Athens and Santorini, Greece",
-      "departs_on": "2026-06-25",
-      "returns_on": "2026-07-06",
-      "trip_cost": 9800.0
-    },
-    "travelers": [
-      "Douglas Pruitt",
-      "Linda Pruitt"
+    "policy_id": "POL-MOT-2026-0016",
+    "policy_number": "2026000010100016",
+    "customer_id": "CUS1000456805",
+    "insured_name": "Meera Krishnan",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "consumables_cover"
     ],
-    "status": "active"
+    "purchased_on": "2026-08-15",
+    "policy_period": {
+      "starts_on": "2026-08-15",
+      "expires_on": "2027-08-14"
+    },
+    "sold_through": "Authorised Toyota dealership",
+    "vehicle": {
+      "registration_number": "TN38CM9174",
+      "make": "Toyota",
+      "model": "Glanza",
+      "variant": "G",
+      "year_of_manufacture": 2022,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 630000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 0,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100016",
+      "incident_date": "2026-12-05",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2124",
-    "customer_id": "CUS-3124",
-    "plan": "premium",
-    "add_ons": [],
-    "purchased_on": "2026-06-02",
-    "sold_through": "Meridian Air checkout",
-    "trip": {
-      "destination": "Paris, France",
-      "departs_on": "2026-07-04",
-      "returns_on": "2026-07-12",
-      "trip_cost": 3400.0
-    },
-    "travelers": [
-      "Alfred Linguini"
+    "policy_id": "POL-MOT-2026-0017",
+    "policy_number": "2026000010100017",
+    "customer_id": "CUS1000456806",
+    "insured_name": "Nikhil Chatterjee",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "roadside_assistance"
     ],
-    "status": "active"
+    "purchased_on": "2026-08-29",
+    "policy_period": {
+      "starts_on": "2026-08-29",
+      "expires_on": "2027-08-28"
+    },
+    "sold_through": "Bharat Shield website",
+    "vehicle": {
+      "registration_number": "MP04YU1938",
+      "make": "Kia",
+      "model": "Sonet",
+      "variant": "HTE",
+      "year_of_manufacture": 2021,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 475000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 20,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100017",
+      "incident_date": "2026-12-05",
+      "decision": "refer"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   },
   {
-    "policy_id": "POL-2125",
-    "customer_id": "CUS-3125",
-    "plan": "economy",
-    "add_ons": [],
-    "purchased_on": "2026-07-10",
-    "sold_through": "Northwind Airlines checkout",
-    "trip": {
-      "destination": "Zurich, Switzerland",
-      "departs_on": "2026-08-03",
-      "returns_on": "2026-08-12",
-      "trip_cost": 2400.0
-    },
-    "travelers": [
-      "Nathan Brandt"
+    "policy_id": "POL-MOT-2026-0018",
+    "policy_number": "2026000010100018",
+    "customer_id": "CUS1000456807",
+    "insured_name": "Divya Shah",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "consumables_cover"
     ],
-    "status": "active"
+    "purchased_on": "2026-10-22",
+    "policy_period": {
+      "starts_on": "2026-10-22",
+      "expires_on": "2027-10-21"
+    },
+    "sold_through": "Authorised Hyundai dealership",
+    "vehicle": {
+      "registration_number": "AP31DN7420",
+      "make": "Hyundai",
+      "model": "Venue",
+      "variant": "S(O)",
+      "year_of_manufacture": 2023,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 580000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 2500
+    },
+    "no_claim_bonus_percent": 25,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100018",
+      "incident_date": "2026-12-05",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
+  },
+  {
+    "policy_id": "POL-MOT-2026-0019",
+    "policy_number": "2026000010100019",
+    "customer_id": "CUS1000456808",
+    "insured_name": "Amitabh Sinha",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "roadside_assistance"
+    ],
+    "purchased_on": "2026-08-07",
+    "policy_period": {
+      "starts_on": "2026-08-07",
+      "expires_on": "2027-08-06"
+    },
+    "sold_through": "PolicyBazaar partner channel",
+    "vehicle": {
+      "registration_number": "BR01DZ3856",
+      "make": "Tata",
+      "model": "Tiago",
+      "variant": "XZ",
+      "year_of_manufacture": 2020,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 360000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 35,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100019",
+      "incident_date": "2026-12-06",
+      "decision": "refer"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
+  },
+  {
+    "policy_id": "POL-MOT-2026-0020",
+    "policy_number": "2026000010100020",
+    "customer_id": "CUS1000456809",
+    "insured_name": "Tanvi Bhat",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "roadside_assistance"
+    ],
+    "purchased_on": "2026-09-28",
+    "policy_period": {
+      "starts_on": "2026-09-28",
+      "expires_on": "2027-09-27"
+    },
+    "sold_through": "HDFC Bank insurance desk",
+    "vehicle": {
+      "registration_number": "KL01DK8265",
+      "make": "Maruti Suzuki",
+      "model": "Ertiga",
+      "variant": "VXi",
+      "year_of_manufacture": 2022,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 370000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 20,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100020",
+      "incident_date": "2026-12-06",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
+  },
+  {
+    "policy_id": "POL-MOT-2026-0021",
+    "policy_number": "2026000010100021",
+    "customer_id": "CUS1000456810",
+    "insured_name": "Manish Gupta",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "roadside_assistance"
+    ],
+    "purchased_on": "2026-09-11",
+    "policy_period": {
+      "starts_on": "2026-09-11",
+      "expires_on": "2027-09-10"
+    },
+    "sold_through": "Authorised Maruti Suzuki dealership",
+    "vehicle": {
+      "registration_number": "AS01EF4932",
+      "make": "Nissan",
+      "model": "Magnite",
+      "variant": "XV",
+      "year_of_manufacture": 2021,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 325000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 2500
+    },
+    "no_claim_bonus_percent": 0,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100021",
+      "incident_date": "2026-12-06",
+      "decision": "refer"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
+  },
+  {
+    "policy_id": "POL-MOT-2026-0022",
+    "policy_number": "2026000010100022",
+    "customer_id": "CUS1000456811",
+    "insured_name": "Ayesha Khan",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "key_and_lock_replacement"
+    ],
+    "purchased_on": "2026-10-11",
+    "policy_period": {
+      "starts_on": "2026-10-11",
+      "expires_on": "2027-10-10"
+    },
+    "sold_through": "Bharat Shield mobile app",
+    "vehicle": {
+      "registration_number": "KA09PQ2176",
+      "make": "Honda",
+      "model": "Elevate",
+      "variant": "V",
+      "year_of_manufacture": 2024,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 590000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 20,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100022",
+      "incident_date": "2026-12-07",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
+  },
+  {
+    "policy_id": "POL-MOT-2026-0023",
+    "policy_number": "2026000010100023",
+    "customer_id": "CUS1000456812",
+    "insured_name": "Sanjay Pawar",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "roadside_assistance"
+    ],
+    "purchased_on": "2026-08-28",
+    "policy_period": {
+      "starts_on": "2026-08-28",
+      "expires_on": "2027-08-27"
+    },
+    "sold_through": "Independent insurance broker",
+    "vehicle": {
+      "registration_number": "MH15HT6049",
+      "make": "Renault",
+      "model": "Triber",
+      "variant": "RXZ",
+      "year_of_manufacture": 2021,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 345000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 25,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100023",
+      "incident_date": "2026-12-07",
+      "decision": "refer"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
+  },
+  {
+    "policy_id": "POL-MOT-2026-0024",
+    "policy_number": "2026000010100024",
+    "customer_id": "CUS1000456813",
+    "insured_name": "Ritika Das",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "roadside_assistance"
+    ],
+    "purchased_on": "2026-09-19",
+    "policy_period": {
+      "starts_on": "2026-09-19",
+      "expires_on": "2027-09-18"
+    },
+    "sold_through": "Authorised Toyota dealership",
+    "vehicle": {
+      "registration_number": "UP16GN8521",
+      "make": "Skoda",
+      "model": "Kushaq",
+      "variant": "Ambition",
+      "year_of_manufacture": 2022,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 490000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 2500
+    },
+    "no_claim_bonus_percent": 35,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100024",
+      "incident_date": "2026-12-07",
+      "decision": "refer"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
+  },
+  {
+    "policy_id": "POL-MOT-2026-0025",
+    "policy_number": "2026000010100025",
+    "customer_id": "CUS1000456814",
+    "insured_name": "Varun Pillai",
+    "insurer": "Bharat Shield General Insurance Ltd. (fictional)",
+    "plan": "comprehensive",
+    "policy_type": "private_car_package",
+    "add_ons": [
+      "zero_depreciation",
+      "consumables_cover"
+    ],
+    "purchased_on": "2026-10-05",
+    "policy_period": {
+      "starts_on": "2026-10-05",
+      "expires_on": "2027-10-04"
+    },
+    "sold_through": "Bharat Shield website",
+    "vehicle": {
+      "registration_number": "GJ06MS7319",
+      "make": "Toyota",
+      "model": "Urban Cruiser Hyryder",
+      "variant": "G",
+      "year_of_manufacture": 2023,
+      "vehicle_type": "private_car"
+    },
+    "insured_declared_value": 770000,
+    "currency": "INR",
+    "coverage": {
+      "own_damage": true,
+      "third_party_liability": true,
+      "third_party_property_damage_limit": 750000,
+      "fire_and_explosion": true,
+      "theft": true,
+      "natural_perils": true,
+      "personal_accident_owner_driver": true,
+      "owner_driver_pa_sum_insured": 1500000
+    },
+    "deductibles": {
+      "compulsory": 1000,
+      "voluntary": 0
+    },
+    "no_claim_bonus_percent": 20,
+    "status": "active",
+    "linked_claim": {
+      "claim_number": "CLM2026000010100025",
+      "incident_date": "2026-12-08",
+      "decision": "approve"
+    },
+    "schedule_note": "Synthetic sample policy schedule for development/testing; coverage, IDV, add-ons and deductibles are illustrative and not an actual insurer-issued contract."
   }
 ]
